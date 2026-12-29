@@ -13,3 +13,35 @@ print(f'Has @ symbol: {has_at}')
 has_com = '.com' in email
 print(f'Has .com: {has_com}')
 
+messy_name = '  sARaH dAVis  '
+print(f"Original name: '{messy_name}'")
+
+clean_name = messy_name.strip().title()
+print(f"Cleaned name: '{clean_name}'")
+
+messy_email = '  SARAH.DAVIS@COMPANY.COM  '
+clean_email = messy_email.strip().lower()
+print(f"Original email: '{messy_email}'")
+print(f"Cleaned email: '{clean_email}'")
+
+name_badge = clean_name.upper()
+print(f'Name badge: {name_badge}')
+
+job_title = 'sOFTWARE ENGINEER'
+clean_title = job_title.capitalize()
+print(f'Job title: {clean_title}')
+
+at_pos = clean_email.find('@')
+email_user = clean_email[:at_pos]
+
+print(f'Email: {clean_email}')
+print(f'Username: {email_user}')
+
+display_name = email_user.replace('.', ' ').title()
+print(f'Display name: {display_name}')
+
+phone = '123-456-7890'
+phone_clean = phone.replace('-', '')
+print(f'Phone with dashes: {phone}')
+print(f'Phone without dashes: {phone_clean}')
+
