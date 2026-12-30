@@ -61,3 +61,14 @@ print(f'Starts with EMP: {starts_with_emp}')
 print(f'Clean email: {clean_email}')
 print(f'Ends with .com: {ends_with_com}')
 
+badge_is_upper = name_badge.isupper()
+print(f'Badge is uppercase: {badge_is_upper}')
+
+email_is_lower = clean_email.islower()
+print(f'Email is lowercase: {email_is_lower}')
+
+dot_count = clean_email.count('.')
+dash_count = employee_code.count('-')
+
+print(f'Dots in email: {dot_count}')
+print(f'Dashes in code: {dash_count}')
