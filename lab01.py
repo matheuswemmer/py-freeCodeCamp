@@ -6,6 +6,7 @@ has_ride_share_app = False
 
 if not distance_mi:
     print(False)
+
 if distance_mi <= 1:
     if (not is_raining):
         print(True)
@@ -22,4 +23,3 @@ elif distance_mi > 6:
         print(False)
 else:
     print(False)
-
